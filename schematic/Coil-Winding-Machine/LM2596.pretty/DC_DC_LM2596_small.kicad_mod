@@ -1,0 +1,170 @@
+(footprint "DC_DC_LM2596_small"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(tags "DC_DC_LM2596")
+	(property "Reference" "U1"
+		(at 0.1016 -2.3368 180)
+		(layer "F.SilkS")
+		(uuid "5b7dcab0-3344-4b72-bffb-85a398c2c9d7")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "DC/DC_LM2596_E"
+		(at 0.0508 -5.588 180)
+		(layer "F.SilkS")
+		(uuid "db8709cf-f815-4605-bde4-f2cc1a5d2ee3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b4af6fe9-4549-40d8-8856-cac6b7bc3ece")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "01b524a0-f0b4-4392-a6e9-d6ca5a5a8be1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetname "/External connections/")
+	(sheetfile "external_connections.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -25.654 -10.668)
+		(end 25.654 -10.668)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ec817e33-51be-419a-84c7-39c22933e2eb")
+	)
+	(fp_line
+		(start -25.654 10.668)
+		(end -25.654 -10.668)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2dff2e19-af1f-468f-aff9-7a9742c05231")
+	)
+	(fp_line
+		(start -25.654 12)
+		(end -2.794 12)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "64abd758-2458-4fb7-89c0-21a32e2ba1fc")
+	)
+	(fp_line
+		(start 2.794 12)
+		(end -2.794 12)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "86fd3e47-3780-4e14-a360-0c4af5c6296e")
+	)
+	(fp_line
+		(start 3 12)
+		(end 25.654 12)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bb177c29-e309-4860-8791-f32c3f712658")
+	)
+	(fp_line
+		(start 25.654 10.668)
+		(end 25.654 -10.668)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e75a64bf-abff-44d7-a83b-e23ff37ffed4")
+	)
+	(fp_text user "IN"
+		(at -22.352 0 0)
+		(layer "F.SilkS")
+		(uuid "493120ed-39c9-4ca3-b91d-6a4972a0394b")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "OUT"
+		(at 17 1.5 0)
+		(layer "F.SilkS")
+		(uuid "e57318d3-97cb-4c7d-88cc-515827de69b8")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -22.86 -7.874)
+		(size 4.572 4.572)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "f586d672-58c3-4766-a5cd-3172a438fc52")
+	)
+	(pad "2" thru_hole rect
+		(at -22.86 8.5)
+		(size 4.572 4.572)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "1a1ea66b-6fd6-4ba8-ac39-9ffcfb147f77")
+	)
+	(pad "3" thru_hole rect
+		(at 17 -7.874)
+		(size 4.572 4.572)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "ecdfb279-df83-4b6b-b053-aebfed61f512")
+	)
+	(pad "4" thru_hole rect
+		(at 17 8.5)
+		(size 4.572 4.572)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "9f9b81ca-4b2a-4a42-8cc6-baf6be297b77")
+	)
+	(embedded_fonts no)
+)

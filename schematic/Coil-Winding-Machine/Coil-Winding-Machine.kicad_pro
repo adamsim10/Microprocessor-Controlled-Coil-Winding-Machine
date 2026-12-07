@@ -576,6 +576,12 @@
           "show": true
         },
         {
+          "group_by": false,
+          "label": "Popis",
+          "name": "Description",
+          "show": true
+        },
+        {
           "group_by": true,
           "label": "Value",
           "name": "Value",
@@ -604,16 +610,62 @@
           "label": "DNP",
           "name": "${DNP}",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": false,
-      "name": "Grouped By Value",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
-    "bus_aliases": {},
+    "bus_aliases": {
+      "BLDC": [
+        "SPI2_SCK",
+        "SPI2_MISO",
+        "SPI2_MOSI",
+        "SPI2_CS",
+        "PWM_A",
+        "PWM_B",
+        "PWM_C",
+        "nRESET",
+        "nFAULT",
+        "CURR_A",
+        "CURR_B",
+        "END_BLDC_L",
+        "END_BLDC_R"
+      ],
+      "LCD": [
+        "USART3_RX",
+        "USART3_TX",
+        "ENC_A",
+        "ENC_B",
+        "ENC_BTN"
+      ],
+      "STEPPER": [
+        "SPI3_SCLK",
+        "SPI3_MISO",
+        "SPI3_MOSI",
+        "SPI3_CS_[1..3]",
+        "STEP_[1..3]",
+        "DIR_[1..3]",
+        "END_LIN",
+        "ROT_WIND",
+        "ROT_UNWIND"
+      ]
+    },
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
@@ -671,16 +723,36 @@
       {
         "filename": "Coil-Winding-Machine.kicad_sch",
         "name": "Coil-Winding-Machine",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "da5a1e6a-2605-436b-a30c-1027586d5c0a"
       }
     ],
-    "used_designators": "R1",
+    "used_designators": "#PWR1-78,#PWR101-114,A1-5,D1,H1-3,J1-19,LD1-26,M1-5,R1-3,R_LD1-26,R_LED2-5,U1-5",
     "variants": []
   },
   "sheets": [
     [
       "da5a1e6a-2605-436b-a30c-1027586d5c0a",
-      "Root"
+      "Coil-Winding-Machine"
+    ],
+    [
+      "3649384a-1f1d-4dbf-808a-2f7c105a9a9d",
+      "Stepper"
+    ],
+    [
+      "f1c0834e-8422-4361-8d91-774cfa24f0e2",
+      "MCU"
+    ],
+    [
+      "03e55030-aa5b-4d40-807c-2b0ebdba48a0",
+      "Power"
+    ],
+    [
+      "034676e6-374f-4e7f-ba20-a92f73f8ed1c",
+      "Diagnostic"
+    ],
+    [
+      "d074ffbd-ce9d-4f75-9abd-ffeebcba6552",
+      "BLDC"
     ]
   ],
   "text_variables": {},

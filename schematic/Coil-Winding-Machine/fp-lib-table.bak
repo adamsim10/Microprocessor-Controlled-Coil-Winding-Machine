@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Nucleo_64_morpho") (type "KiCad") (uri "${KIPRJMOD}/Nucleo_64_morpho.pretty") (options "") (descr ""))
+)
