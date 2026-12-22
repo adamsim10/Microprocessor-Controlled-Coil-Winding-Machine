@@ -1,0 +1,12 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Generovat Doxygen dokumentaci",
+            "type": "shell",
+            "command": "doxygen Doxyfile",
+            "group": "build",
+            "problemMatcher": []
+        }
+    ]
+}

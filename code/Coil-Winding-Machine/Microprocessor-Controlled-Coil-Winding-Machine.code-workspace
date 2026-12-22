@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"name": "Coil-Winding-Machine",
+			"path": "."
+		},
+		{
+			"name": "arduino",
+			"path": "C:/Users/amogus/.platformio/packages/framework-arduinoststm32/cores/arduino"
+		},
+		{
+			"name": "G491RC(I-T)_G491RE(I-T-Y)x(Z)_G4A1RE(I-T-Y)",
+			"path": "C:/Users/amogus/.platformio/packages/framework-arduinoststm32/variants/STM32G4xx/G491RC(I-T)_G491RE(I-T-Y)x(Z)_G4A1RE(I-T-Y)"
+		}
+	],
+	"settings": {}
+}

@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['radialaxis_0',['RadialAxis',['../class_radial_axis.html',1,'RadialAxis'],['../class_radial_axis.html#a8e308f7dbeda9d2a7619a6ac0836aad8',1,'RadialAxis::RadialAxis()']]],
+  ['radialaxis_2ecpp_1',['RadialAxis.cpp',['../_radial_axis_8cpp.html',1,'']]],
+  ['radialaxis_2eh_2',['RadialAxis.h',['../_radial_axis_8h.html',1,'']]],
+  ['radmotor_3',['radMotor',['../test__stepper_8cpp.html#a395abc40d2bce7b190f945807d7d8f8c',1,'test_stepper.cpp']]],
+  ['raw_5fdiag1_4',['raw_diag1',['../struct_d_r_v8434_faults.html#adc9688ad22aa20f81691abf28c9fe99e',1,'DRV8434Faults']]],
+  ['raw_5fdiag2_5',['raw_diag2',['../struct_d_r_v8434_faults.html#aa87c484b5c47e1cd2d265f8e512c211c',1,'DRV8434Faults']]],
+  ['raw_5ffault_6',['raw_fault',['../struct_d_r_v8434_faults.html#a19c11425095c881a7de8228af016eaf5',1,'DRV8434Faults::raw_fault'],['../struct_m_p6602_faults.html#a2244dbda82fedb7a92980e548a2d2e70',1,'MP6602Faults::raw_fault']]],
+  ['raw_5focp_7',['raw_ocp',['../struct_m_p6602_faults.html#af14bcb0017310f62d00f7e178dcb07f6',1,'MP6602Faults']]],
+  ['read_5fbit_8',['READ_BIT',['../namespace_d_r_v8434_1_1_s_p_i.html#a572a81f3ff70114bb4d53b34a29cdf12',1,'DRV8434::SPI']]],
+  ['readbemf_9',['readBEMF',['../class_m_p6602_driver.html#a68e16875cf849b1072fbb42a325b013b',1,'MP6602Driver']]],
+  ['readme_2emd_10',['README.md',['../_r_e_a_d_m_e_8md.html',1,'']]],
+  ['readregister_11',['readRegister',['../class_d_r_v8434_driver.html#a673fed2ede8a0eda03e3649c9fab0285',1,'DRV8434Driver::readRegister()'],['../class_m_p6602_driver.html#a2fbe53c6ee4de9a3204414270d6a795a',1,'MP6602Driver::readRegister()']]],
+  ['registerstep_12',['registerStep',['../class_stepper_axis.html#a5862bb816f24509d461dca2268877285',1,'StepperAxis']]],
+  ['removetrigger_13',['removeTrigger',['../class_stepper_axis.html#a08ea02f0f06cb46cbc767d1cddc88b6e',1,'StepperAxis']]],
+  ['resetdirectionchangecount_14',['resetDirectionChangeCount',['../class_stepper_axis.html#ad8010321d9ffccf82f25afc89e507344',1,'StepperAxis']]],
+  ['resetrevcount_15',['resetRevCount',['../class_radial_axis.html#a810bf1d03af8980ac535fa0cfbdc79d1',1,'RadialAxis']]],
+  ['reverse_5fonly_16',['REVERSE_ONLY',['../_stepper_axis_8h.html#a63e8a332a87116954455bd9d9e6a2e5aaf2abf4ab1e11936d7a9d5d32f334ac34',1,'StepperAxis.h']]],
+  ['reversedirection_17',['reverseDirection',['../class_stepper_axis.html#abd1e292c03d7e49ff8ea7c5f90c588c7',1,'StepperAxis']]],
+  ['rot_5fenc_5fa_18',['ROT_ENC_A',['../namespace_h_w_config.html#a17eead449b16842bc0ab3987bf62cc76',1,'HWConfig']]],
+  ['rot_5fenc_5fb_19',['ROT_ENC_B',['../namespace_h_w_config.html#af992542227c1008e1f6cf0c984eb854a',1,'HWConfig']]],
+  ['rot_5fenc_5fbtn_20',['ROT_ENC_BTN',['../namespace_h_w_config.html#ad351e0a96803ddb37e4065f5bc0b556b',1,'HWConfig']]],
+  ['rot_5funwind_21',['ROT_UNWIND',['../namespace_h_w_config.html#a43e845fd2df02ba79e57150af4201ee2',1,'HWConfig']]],
+  ['rot_5fwind_22',['ROT_WIND',['../namespace_h_w_config.html#a0dda9c4750806eb827eabd63f6272526',1,'HWConfig']]],
+  ['run_5fcurrent_5fma_23',['run_current_mA',['../struct_m_p6602_config.html#a83e6f2d4e832225d80549f6bda70436a',1,'MP6602Config']]]
+];
